@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Ahmed Ali</h1>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="section hero">
+        <img src="images/profile.png" alt="Profile Photo">
+        <h2>Hello, I'm Ahmed Ali</h2>
+        <h3>Web Development Student</h3>
+        <p>
+            I am learning how to build simple websites using HTML and CSS.
+        </p>
+    </div>
+
+    <!-- 1. قسم About Me -->
+    <div class="section" id="about">
+        <h2>About Me</h2>
+        <p>I am currently a student at the <strong>University College of Applied Sciences</strong>. <mark>My goal</mark> is to learn how to create clean and simple web pages using basic technologies.</p>
+        <blockquote>"The expert in anything was once a beginner."</blockquote>
+    </div>
+
+    <!-- 2. قسم My Skills -->
+    <div class="section" id="skills">
+        <h2>My Skills</h2>
+        <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </div>
+
+    <!-- 3. قسم My Projects -->
+    <div class="section" id="projects">
+        <h2>My Projects</h2>
+        <div class="project-box">
+            <h3>Personal Website</h3>
+            <p>A simple personal website built with HTML and CSS.</p>
+            <a href="https://github.com" class="project-link">View Project</a>
+        </div>
+        <div class="project-box">
+            <h3>Campus Page</h3>
+            <p>A static webpage about my university using HTML.</p>
+            <a href="https://github.com" class="project-link">View Project</a>
+        </div>
+    </div>
+
+    <!-- 4. قسم Contact Me -->
+    <div class="section" id="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit" id="submit-btn">Send Message</button>
+        </form>
+    </div>
+
+</body>
+</html>
+
+
